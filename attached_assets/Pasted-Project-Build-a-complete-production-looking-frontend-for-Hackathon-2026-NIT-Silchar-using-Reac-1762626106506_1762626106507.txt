@@ -1,0 +1,74 @@
+Project: Build a complete, production-looking frontend for "Hackathon 2026" (NIT Silchar) using React and Tailwind CSS. Target: run & host on Replit. Deliver a scaffolded repo with clear components, routes, sample data, and README. Follow the content and important dates/details from the provided assignment PDF.
+
+Requirements & scope
+1. Tech stack:
+   - React (Vite or Create React App)
+   - Tailwind CSS for styling (configure PostCSS)
+   - React Router for routes
+   - Local state only (no backend). Store sample registrations in localStorage to simulate persistence.
+   - Build accessible components (aria labels, keyboard nav).
+
+2. Pages / Routes:
+   - `/` Home / Landing (hero with headline: "Hackathon 2026 — NIT Silchar", subtext, big CTA "Register Now")
+   - `/about` About & Objectives: brief intro about NIT Silchar + objectives of Hackathon 2026
+   - `/rounds` Rounds & Format: show Round 1 (Online — Jan 2026, MCQs), Round 2 (Online — Feb 2026), Round 3 (Offline at NIT Silchar — Feb 2026). Use cards per round with icons and dates.
+   - `/prizes` Prizes & Certificates: show 1st ₹50,000; 2nd ₹40,000; 3rd ₹30,000; certificate tiers and rules.
+   - `/register` Registration form (team registration)
+   - `/organizers` Organizing team & contact details
+   - `/submissions` Admin mock dashboard — list of registrations from localStorage; ability to mark shortlisted.
+   - `/contact` Contact form or contact cards.
+
+3. Registration form fields & UX:
+   - Team leader name, email, phone
+   - Team name
+   - Team member names (min 1, max 3 as per PDF)
+   - Category / Background (UG/PG/PhD) dropdown
+   - Upload field for payment proof (simulate; accept file and store filename)
+   - Registration fee info visible (Rs. 2000 per team) and the bank info displayed (show placeholders for account number/name/IFSC as in the PDF)
+   - Client validation: required fields, email pattern, phone numeric pattern
+   - On submit: show success screen/modal and save registration to localStorage; send toast confirmation.
+
+4. Content & copy:
+   - Use the event objective, dates, and registration deadlines from the assignment PDF (Registration deadline: 30 Dec 2025; Submission deadline for project: 15 Nov 2025; rounds: Jan–Feb 2026). Make copy concise and authoritative. Use the Google Drive submission link placeholder where needed.
+   - Cite the PDF in the README as the source of event rules/content. (For dev purposes put the drive link placeholder in the site footer).
+
+5. Visual & UI guidelines:
+   - Minimal, modern, good typography (use system fonts), generous spacing, subtle shadows, rounded 2xl corners for cards.
+   - Big primary CTA color (use Tailwind classes; avoid inline color hexes for easy theming).
+   - Mobile-first responsive layout; nav collapses to hamburger on small screens.
+   - Use simple SVG icons (hero, calendar, trophy, map pin).
+   - Accessibility: semantic HTML, alt text for images, aria-labels for interactive controls.
+
+6. Components to create:
+   - `Header` (logo, nav links, register button)
+   - `Hero` (title, tagline, primary CTA)
+   - `Card` reusable (used for rounds, prizes, organizers)
+   - `RegistrationForm` with validation and localStorage persistence
+   - `Modal` for terms & success
+   - `AdminList` for viewing registrations
+   - `Footer` with contact, bank & drive link
+
+7. Extra features (nice to have):
+   - Simple timeline component showing the three rounds chronologically.
+   - Filter/sort on admin page (by date, by shortlisted).
+   - Download CSV button (generate CSV from localStorage client-side) for submissions.
+   - Animated small entrance transitions using Framer Motion (optional).
+
+8. Testing & docs:
+   - README: how to run locally on Replit, how to deploy, where to edit content/dates, and a list of routes/components.
+   - Add comments in code where the developer should replace placeholder bank/account/drive links.
+   - Provide a `mock-data.js` with example registrations.
+
+9. Replit-specific guidance:
+   - Use a Replit React template (Vite or CRA).
+   - Ensure `npm start` / `yarn start` works on Replit.
+   - Include a `replit.nix` or `replit` configuration if required by the template.
+   - Include step-by-step deployment instructions in README for Replit (one-click run).
+
+Content summary from assignment PDF (to include on site):
+- Team size rules: up to Three individuals (UG/PG/PhD).  
+- Registration fee: Rs. 2000 per team (bank details placeholder, IFSC SBIN0007061).  
+- Registration deadline: 30 December 2025.  
+- Rounds schedule: Round 1 — Online (Jan 2026, screening MCQs), Round 2 — Online (Feb 2026, problem statements), Round 3 — Offline at NIT Silchar (Feb 2026 last week).  
+- Prize: 1st ₹50,000; 2nd ₹40,000; 3rd ₹30,000.  
+Use these exact dates/texts on the pages. (Source: assignment PDF)
